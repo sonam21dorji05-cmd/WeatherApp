@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etDialogLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Location name" />
+
+    <EditText
+        android:id="@+id/etDialogTemp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Temperature (°C)"
+        android:inputType="numberDecimal|numberSigned" />
+
+    <EditText
+        android:id="@+id/etDialogCondition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Condition" />
+
+    <EditText
+        android:id="@+id/etDialogHumidity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Humidity (%)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etDialogWind"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Wind speed (m/s)"
+        android:inputType="numberDecimal|numberSigned" />
+
+</LinearLayout>
